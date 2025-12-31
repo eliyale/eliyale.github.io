@@ -6,7 +6,15 @@
       <nav id="site-nav" class="greedy-nav">
         <button><span class="navicon"></span></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ base_path }}/">{{ site.title }}</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg persist">
+            <a href="{{ base_path }}/" class="site-logo">
+              {% if site.masthead_image contains "://" %}
+                <img src="{{ site.masthead_image }}" alt="{{ author.name }}"  fetchpriority="high" />
+              {% else %}
+                <img src="{{ site.masthead_image | prepend: "/images/" | prepend: base_path }}" alt="{{ author.name }}"  fetchpriority="high" />
+              {% endif %}
+            </a>
+          </li>          
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
