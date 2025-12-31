@@ -11,5 +11,14 @@
     ],
     "workspaceFolder": "/usr/src/app",
     "remoteUser": "vscode",
-    "forwardPorts": [4000] // Add port forwarding
+    "forwardPorts": [4000], // Add port forwarding
+    "postStartCommand": "echo 'alias restart-jekyll=\"pkill -f jekyll || true; jekyll serve -H 0.0.0.0 -w --config _config.yml,_config_docker.yml\"' >> ~/.bashrc",
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "terminal.integrated.defaultProfile.linux": "bash",
+                "terminal.integrated.profiles.linux": { "bash": { "path": "/bin/bash" } }
+            }
+        }
+    }
 }
