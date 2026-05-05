@@ -13,10 +13,10 @@ title                    : "Eli Vincent Yale"
 title_separator          : "-"
 name                     : &name "Eli Vincent Yale"
 description              : &description "Eli Yale's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+url                      : https://eliyale.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "eliyale/eliyale.github.io"
 masthead_image           : "logo.svg" # filename of masthead image placed in /images/
 
 # Site Author - The following control what appear as part of the author content on the side bar.
