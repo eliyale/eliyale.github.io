@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a robotics engineer, climber, and skier from California. I love building all sorts of things including drones, ground vehicles, subs, woodcraft, metal fab, and pyro-light effects. I think building things and invention is the best way to address challenges from climate change, AI advancement, and global relations. My technical focuses include python, C/C++, cryptography, containerization, hardware prototyping, and robotics. In 2025 I finished my work building an Upfitter SDK for Trucks and Vans at Ford Greenfield Labs in Palo Alto. I am now taking Mechanical Engineering classes through RWTH and pursuing personal projects. I earned a B.S. in Computer Engineering from Santa Clara University and I am currently pursing an M.S. in Robotics at the University of Utah. In my spare time, I love to rock climb, ski, highline, mountain bike, scuba dive, whitewater kayak, spin flow arts, and play music.
+I am an engineer, climber, skier, and kayaker from California. I love building things and playing in the mountains. Hit me up if you want to collaborate on either.
+
+My current technical focus is on surgical robotics and I have 5 year of experience as a software engineer and researcher at Ford Greenfield Labs in Palo Alto. I earned a B.S. in Computer Engineering from Santa Clara University and I am currently pursing an M.S. in Robotics at the University of Utah. In my spare time, I love to rock climb, ski, highline, mountain bike, scuba dive, whitewater kayak, spin flow arts, and play music.
 
 Highlights
 ======
